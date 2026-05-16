@@ -401,7 +401,7 @@
                             style="margin-bottom: 20px; font-size: 2rem; font-weight: bold;">INSTITUT DE FORMATION
                             PROFESSIONNELLE(IFPM)</h1>
                         <p class="hero-text" data-aos="slide-up" data-aos-delay="100"
-                            style="margin-bottom: 30px; font-size: 1rem; line-height: 1.6;">Nos programmes bilingues
+                            style="margin-bottom: 30px; font-size: 1rem; line-height: 1.6;">Nos programmes bdvqdvavaqilingues
                             préparent les étudiants à exceller dans un monde globalisé.</p>
                         <div class="btn-group" data-aos="slide-up" data-aos-delay="300"
                             style="display: flex; gap: 15px;">
