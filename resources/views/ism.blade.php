@@ -1528,14 +1528,14 @@
             <div class="ifpm-row">
                 @php
                     $batiment = [
-                        ['Maçonnerie', 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80', 'Apprenez à construire murs, fondations et structures. Un métier essentiel toujours en forte demande.', '12 mois', 'Très demandé', ['Lecture de plans', 'Coffrage et béton armé', 'Stage en entreprise']],
-                        ['Plomberie & Sanitaire', 'https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=600&q=80', "Maîtrisez l'installation et la maintenance des réseaux d'eau, sanitaires et appareils.", '12 mois', 'Populaire', ['Réseaux eau / évacuation', 'Installation sanitaire', 'Dépannage']],
-                        ['Carrelage Bâtiment', 'https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=600&q=80', 'Spécialisez-vous dans la pose de carreaux, faïences et revêtements de sols et murs.', '9 mois', null, ['Préparation supports', 'Techniques de pose', 'Finitions soignées']],
-                        ['Électricité Bâtiment', 'https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&q=80', 'Devenez électricien : installation, mise aux normes et maintenance des installations.', '12 mois', 'Très demandé', ['Schémas électriques', 'Installation domestique', 'Sécurité électrique']],
-                        ['Électricité Industrielle', 'https://images.unsplash.com/photo-1565608438257-fac3c27beb36?w=600&q=80', 'Spécialisez-vous dans les installations électriques des industries et infrastructures.', '18 mois', null, ['Automatismes', 'Maintenance préventive', 'Haute tension']],
-                        ['Soudure', 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80', "Apprenez les techniques de soudure : à l'arc, MIG, TIG. Un métier rémunérateur.", '9 mois', null, ["Soudure à l'arc", 'Soudure MIG/TIG', 'Lecture de plans']],
-                        ['Chaudronnerie', 'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=600&q=80', "Travail des métaux : façonnage, assemblage et fabrication d'éléments métalliques.", '12 mois', null, ['Traçage et débitage', 'Mise en forme', 'Assemblage']],
-                        ['Staff & Décoration', 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80', "Maîtrisez l'art de la décoration intérieure, plafonds, moulures et finitions.", '9 mois', null, ['Plafonds décoratifs', 'Moulures et corniches', 'Peinture déco']],
+                        ['Maçonnerie', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Apprenez à construire murs, fondations et structures. Un métier essentiel toujours en forte demande.', '12 mois', 'Très demandé', ['Lecture de plans', 'Coffrage et béton armé', 'Stage en entreprise']],
+                        ['Plomberie & Sanitaire', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Maîtrisez l'installation et la maintenance des réseaux d'eau, sanitaires et appareils.", '12 mois', 'Populaire', ['Réseaux eau / évacuation', 'Installation sanitaire', 'Dépannage']],
+                        ['Carrelage Bâtiment', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Spécialisez-vous dans la pose de carreaux, faïences et revêtements de sols et murs.', '9 mois', null, ['Préparation supports', 'Techniques de pose', 'Finitions soignées']],
+                        ['Électricité Bâtiment', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Devenez électricien : installation, mise aux normes et maintenance des installations.', '12 mois', 'Très demandé', ['Schémas électriques', 'Installation domestique', 'Sécurité électrique']],
+                        ['Électricité Industrielle', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Spécialisez-vous dans les installations électriques des industries et infrastructures.', '18 mois', null, ['Automatismes', 'Maintenance préventive', 'Haute tension']],
+                        ['Soudure', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Apprenez les techniques de soudure : à l'arc, MIG, TIG. Un métier rémunérateur.", '9 mois', null, ["Soudure à l'arc", 'Soudure MIG/TIG', 'Lecture de plans']],
+                        ['Chaudronnerie', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Travail des métaux : façonnage, assemblage et fabrication d'éléments métalliques.", '12 mois', null, ['Traçage et débitage', 'Mise en forme', 'Assemblage']],
+                        ['Staff & Décoration', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Maîtrisez l'art de la décoration intérieure, plafonds, moulures et finitions.", '9 mois', null, ['Plafonds décoratifs', 'Moulures et corniches', 'Peinture déco']],
                     ];
                 @endphp
                 @foreach($batiment as $i => $m)
@@ -1569,10 +1569,10 @@
             <div class="ifpm-row">
                 @php
                     $mode = [
-                        ['Couture Professionnelle', 'https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=600&q=80', "Devenez couturier(ère) professionnel(le) : confection, retouches, créations sur mesure.", '12 mois', 'Populaire', ['Prise de mesures', 'Coupe et assemblage', 'Création de modèles']],
-                        ['Stylisme & Modélisme', 'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=80', 'Créez vos propres collections : design, patronage et confection haut de gamme.', '18 mois', null, ['Design de mode', 'Patronage', 'Création de collection']],
-                        ['Coiffure Professionnelle', 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80', "Maîtrisez l'art de la coiffure : coupes, tresses, soins capillaires et tendances modernes.", '9 mois', 'Très demandé', ['Coupes hommes/femmes', 'Tressage et nattes', 'Soins capillaires']],
-                        ['Esthétique & Cosmétique', 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80', 'Spécialisez-vous dans les soins du visage, du corps et la fabrication de cosmétiques.', '12 mois', null, ['Soins du visage', 'Manucure / Pédicure', 'Cosmétiques naturels']],
+                        ['Couture Professionnelle', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Devenez couturier(ère) professionnel(le) : confection, retouches, créations sur mesure.", '12 mois', 'Populaire', ['Prise de mesures', 'Coupe et assemblage', 'Création de modèles']],
+                        ['Stylisme & Modélisme', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Créez vos propres collections : design, patronage et confection haut de gamme.', '18 mois', null, ['Design de mode', 'Patronage', 'Création de collection']],
+                        ['Coiffure Professionnelle', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Maîtrisez l'art de la coiffure : coupes, tresses, soins capillaires et tendances modernes.", '9 mois', 'Très demandé', ['Coupes hommes/femmes', 'Tressage et nattes', 'Soins capillaires']],
+                        ['Esthétique & Cosmétique', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Spécialisez-vous dans les soins du visage, du corps et la fabrication de cosmétiques.', '12 mois', null, ['Soins du visage', 'Manucure / Pédicure', 'Cosmétiques naturels']],
                     ];
                 @endphp
                 @foreach($mode as $i => $m)
@@ -1606,10 +1606,10 @@
             <div class="ifpm-row">
                 @php
                     $info = [
-                        ['Maintenance Informatique', 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80', "Apprenez à diagnostiquer, réparer et maintenir tout type de matériel informatique.", '9 mois', null, ['Diagnostic de pannes', 'Réparation matérielle', 'Installation logicielle']],
-                        ['Maintenance Réseaux', 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80', "Spécialisez-vous dans l'installation et la maintenance des réseaux d'entreprise.", '12 mois', null, ['Câblage réseau', 'Configuration routeurs', 'Sécurité réseau']],
-                        ['Infographie', 'https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&q=80', 'Créez des visuels professionnels : affiches, logos, cartes de visite, supports digitaux.', '9 mois', 'Tendance', ['Photoshop & Illustrator', 'Création de logos', 'Mise en page']],
-                        ['Montage Audiovisuel', 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80', 'Maîtrisez le montage vidéo, le son et la post-production pour cinéma et web.', '9 mois', null, ['Premiere Pro / DaVinci', 'Montage son', 'Effets spéciaux']],
+                        ['Maintenance Informatique', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', "Apprenez à diagnostiquer, réparer et maintenir tout type de matériel informatique.", '9 mois', null, ['Diagnostic de pannes', 'Réparation matérielle', 'Installation logicielle']],
+                        ['Maintenance Réseaux', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', "Spécialisez-vous dans l'installation et la maintenance des réseaux d'entreprise.", '12 mois', null, ['Câblage réseau', 'Configuration routeurs', 'Sécurité réseau']],
+                        ['Infographie', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', 'Créez des visuels professionnels : affiches, logos, cartes de visite, supports digitaux.', '9 mois', 'Tendance', ['Photoshop & Illustrator', 'Création de logos', 'Mise en page']],
+                        ['Montage Audiovisuel', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', 'Maîtrisez le montage vidéo, le son et la post-production pour cinéma et web.', '9 mois', null, ['Premiere Pro / DaVinci', 'Montage son', 'Effets spéciaux']],
                     ];
                 @endphp
                 @foreach($info as $i => $m)
@@ -1643,8 +1643,8 @@
             <div class="ifpm-row">
                 @php
                     $sante = [
-                        ['Auxiliaire de Vie', 'https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=600&q=80', "Accompagnez les personnes âgées ou en perte d'autonomie dans leur quotidien.", '9 mois', 'En forte demande', ["Soins d'hygiène", 'Aide aux repas', 'Soutien moral']],
-                        ['Auxiliaire de Puériculture', 'https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?w=600&q=80', 'Prenez soin des nouveau-nés et jeunes enfants en crèche, hôpital ou maternité.', '12 mois', null, ['Soins nourrissons', "Éveil de l'enfant", 'Hygiène et sécurité']],
+                        ['Auxiliaire de Vie', '/asset_vitrine/assets/img/update1/filieres/sante-1.jpg', "Accompagnez les personnes âgées ou en perte d'autonomie dans leur quotidien.", '9 mois', 'En forte demande', ["Soins d'hygiène", 'Aide aux repas', 'Soutien moral']],
+                        ['Auxiliaire de Puériculture', '/asset_vitrine/assets/img/update1/filieres/sante-2.jpg', 'Prenez soin des nouveau-nés et jeunes enfants en crèche, hôpital ou maternité.', '12 mois', null, ['Soins nourrissons', "Éveil de l'enfant", 'Hygiène et sécurité']],
                         ['Aide Chimiste Biologiste', 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600&q=80', 'Assistez les techniciens en laboratoire pour les analyses chimiques et biologiques.', '12 mois', null, ['Manipulation laboratoire', 'Préparation échantillons', 'Sécurité chimique']],
                     ];
                 @endphp
@@ -1680,7 +1680,7 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="fade-up">
                     <div class="ifpm-metier-card">
                         <div class="ifpm-metier-img">
-                            <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=600&q=80" alt="Langues">
+                            <img src="/asset_vitrine/assets/img/update1/filieres/bouquin.jpg" alt="Langues">
                             <span class="ifpm-metier-duree"><i class="far fa-clock"></i> 6 mois</span>
                         </div>
                         <div class="ifpm-metier-content">
