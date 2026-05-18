@@ -16,7 +16,7 @@ return new class extends Migration
     $table->string('nom')->unique();
     $table->string('code')->unique();
     $table->text('description')->nullable();
-    $table->foreignId('responsable_id')->constrained('users')->onDelete('set null');
+    $table->foreignId('responsable_id')->nullable()->constrained('users')->nullOnDelete();
     $table->string('status')->default('pending'); // pending, Success, completed, failed
     $table->timestamps();
 });

@@ -1528,14 +1528,14 @@
             <div class="ifpm-row">
                 @php
                     $batiment = [
-                        ['Maçonnerie', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Apprenez à construire murs, fondations et structures. Un métier essentiel toujours en forte demande.', '12 mois', 'Très demandé', ['Lecture de plans', 'Coffrage et béton armé', 'Stage en entreprise']],
-                        ['Plomberie & Sanitaire', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Maîtrisez l'installation et la maintenance des réseaux d'eau, sanitaires et appareils.", '12 mois', 'Populaire', ['Réseaux eau / évacuation', 'Installation sanitaire', 'Dépannage']],
-                        ['Carrelage Bâtiment', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Spécialisez-vous dans la pose de carreaux, faïences et revêtements de sols et murs.', '9 mois', null, ['Préparation supports', 'Techniques de pose', 'Finitions soignées']],
-                        ['Électricité Bâtiment', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Devenez électricien : installation, mise aux normes et maintenance des installations.', '12 mois', 'Très demandé', ['Schémas électriques', 'Installation domestique', 'Sécurité électrique']],
-                        ['Électricité Industrielle', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Spécialisez-vous dans les installations électriques des industries et infrastructures.', '18 mois', null, ['Automatismes', 'Maintenance préventive', 'Haute tension']],
-                        ['Soudure', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Apprenez les techniques de soudure : à l'arc, MIG, TIG. Un métier rémunérateur.", '9 mois', null, ["Soudure à l'arc", 'Soudure MIG/TIG', 'Lecture de plans']],
-                        ['Chaudronnerie', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Travail des métaux : façonnage, assemblage et fabrication d'éléments métalliques.", '12 mois', null, ['Traçage et débitage', 'Mise en forme', 'Assemblage']],
-                        ['Staff & Décoration', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Maîtrisez l'art de la décoration intérieure, plafonds, moulures et finitions.", '9 mois', null, ['Plafonds décoratifs', 'Moulures et corniches', 'Peinture déco']],
+                        ['Maçonnerie', '/asset_vitrine/assets/img/update1/filieres/maconnerie.jpg', 'Apprenez à construire murs, fondations et structures. Un métier essentiel toujours en forte demande.', '12 mois', 'Très demandé', ['Lecture de plans', 'Coffrage et béton armé', 'Stage en entreprise']],
+                        ['Plomberie & Sanitaire', '/asset_vitrine/assets/img/update1/filieres/plomberie.jpg', "Maîtrisez l'installation et la maintenance des réseaux d'eau, sanitaires et appareils.", '12 mois', 'Populaire', ['Réseaux eau / évacuation', 'Installation sanitaire', 'Dépannage']],
+                        ['Carrelage Bâtiment', '/asset_vitrine/assets/img/update1/filieres/carrelage.jpg', 'Spécialisez-vous dans la pose de carreaux, faïences et revêtements de sols et murs.', '9 mois', null, ['Préparation supports', 'Techniques de pose', 'Finitions soignées']],
+                        ['Électricité Bâtiment', '/asset_vitrine/assets/img/update1/filieres/electricite-batiment.jpg', 'Devenez électricien : installation, mise aux normes et maintenance des installations.', '12 mois', 'Très demandé', ['Schémas électriques', 'Installation domestique', 'Sécurité électrique']],
+                        ['Électricité Industrielle', '/asset_vitrine/assets/img/update1/filieres/electricite-industrielle.jpg', 'Spécialisez-vous dans les installations électriques des industries et infrastructures.', '18 mois', null, ['Automatismes', 'Maintenance préventive', 'Haute tension']],
+                        ['Soudure', '/asset_vitrine/assets/img/update1/filieres/soudure.jpg', "Apprenez les techniques de soudure : à l'arc, MIG, TIG. Un métier rémunérateur.", '9 mois', null, ["Soudure à l'arc", 'Soudure MIG/TIG', 'Lecture de plans']],
+                        ['Chaudronnerie', '/asset_vitrine/assets/img/update1/filieres/chaudronnerie.jpg', "Travail des métaux : façonnage, assemblage et fabrication d'éléments métalliques.", '12 mois', null, ['Traçage et débitage', 'Mise en forme', 'Assemblage']],
+                        ['Staff & Décoration', '/asset_vitrine/assets/img/update1/filieres/staff-decoration.jpg', "Maîtrisez l'art de la décoration intérieure, plafonds, moulures et finitions.", '9 mois', null, ['Plafonds décoratifs', 'Moulures et corniches', 'Peinture déco']],
                     ];
                 @endphp
                 @foreach($batiment as $i => $m)
@@ -1569,10 +1569,10 @@
             <div class="ifpm-row">
                 @php
                     $mode = [
-                        ['Couture Professionnelle', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Devenez couturier(ère) professionnel(le) : confection, retouches, créations sur mesure.", '12 mois', 'Populaire', ['Prise de mesures', 'Coupe et assemblage', 'Création de modèles']],
-                        ['Stylisme & Modélisme', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Créez vos propres collections : design, patronage et confection haut de gamme.', '18 mois', null, ['Design de mode', 'Patronage', 'Création de collection']],
-                        ['Coiffure Professionnelle', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', "Maîtrisez l'art de la coiffure : coupes, tresses, soins capillaires et tendances modernes.", '9 mois', 'Très demandé', ['Coupes hommes/femmes', 'Tressage et nattes', 'Soins capillaires']],
-                        ['Esthétique & Cosmétique', '/asset_vitrine/assets/img/update1/filieres/industrie.jpg', 'Spécialisez-vous dans les soins du visage, du corps et la fabrication de cosmétiques.', '12 mois', null, ['Soins du visage', 'Manucure / Pédicure', 'Cosmétiques naturels']],
+                        ['Couture Professionnelle', '/asset_vitrine/assets/img/update1/filieres/couture.jpg', "Devenez couturier(ère) professionnel(le) : confection, retouches, créations sur mesure.", '12 mois', 'Populaire', ['Prise de mesures', 'Coupe et assemblage', 'Création de modèles']],
+                        ['Stylisme & Modélisme', '/asset_vitrine/assets/img/update1/filieres/stylisme.jpg', 'Créez vos propres collections : design, patronage et confection haut de gamme.', '18 mois', null, ['Design de mode', 'Patronage', 'Création de collection']],
+                        ['Coiffure Professionnelle', '/asset_vitrine/assets/img/update1/filieres/coiffure.jpg', "Maîtrisez l'art de la coiffure : coupes, tresses, soins capillaires et tendances modernes.", '9 mois', 'Très demandé', ['Coupes hommes/femmes', 'Tressage et nattes', 'Soins capillaires']],
+                        ['Esthétique & Cosmétique', '/asset_vitrine/assets/img/update1/filieres/esthetique.jpg', 'Spécialisez-vous dans les soins du visage, du corps et la fabrication de cosmétiques.', '12 mois', null, ['Soins du visage', 'Manucure / Pédicure', 'Cosmétiques naturels']],
                     ];
                 @endphp
                 @foreach($mode as $i => $m)
@@ -1606,9 +1606,9 @@
             <div class="ifpm-row">
                 @php
                     $info = [
-                        ['Maintenance Informatique', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', "Apprenez à diagnostiquer, réparer et maintenir tout type de matériel informatique.", '9 mois', null, ['Diagnostic de pannes', 'Réparation matérielle', 'Installation logicielle']],
-                        ['Maintenance Réseaux', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', "Spécialisez-vous dans l'installation et la maintenance des réseaux d'entreprise.", '12 mois', null, ['Câblage réseau', 'Configuration routeurs', 'Sécurité réseau']],
-                        ['Infographie', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', 'Créez des visuels professionnels : affiches, logos, cartes de visite, supports digitaux.', '9 mois', 'Tendance', ['Photoshop & Illustrator', 'Création de logos', 'Mise en page']],
+                        ['Maintenance Informatique', '/asset_vitrine/assets/img/update1/filieres/maintenance-info.jpg', "Apprenez à diagnostiquer, réparer et maintenir tout type de matériel informatique.", '9 mois', null, ['Diagnostic de pannes', 'Réparation matérielle', 'Installation logicielle']],
+                        ['Maintenance Réseaux', '/asset_vitrine/assets/img/update1/filieres/reseaux.jpg', "Spécialisez-vous dans l'installation et la maintenance des réseaux d'entreprise.", '12 mois', null, ['Câblage réseau', 'Configuration routeurs', 'Sécurité réseau']],
+                        ['Infographie', '/asset_vitrine/assets/img/update1/filieres/infographie.jpg', 'Créez des visuels professionnels : affiches, logos, cartes de visite, supports digitaux.', '9 mois', 'Tendance', ['Photoshop & Illustrator', 'Création de logos', 'Mise en page']],
                         ['Montage Audiovisuel', '/asset_vitrine/assets/img/update1/filieres/informatique.jpg', 'Maîtrisez le montage vidéo, le son et la post-production pour cinéma et web.', '9 mois', null, ['Premiere Pro / DaVinci', 'Montage son', 'Effets spéciaux']],
                     ];
                 @endphp
