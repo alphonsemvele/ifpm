@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- CSS du template (gardés pour ne pas casser ce qui existe ailleurs) -->
+    <!-- CSS du template -->
     <link rel="stylesheet" href="{{ asset('asset_vitrine/assets/css/app.min.css') }}">
     <link rel="stylesheet" href="{{ asset('asset_vitrine/assets/css/fontawesome.min.css') }}">
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
@@ -30,8 +30,6 @@
     <style>
         /* ============================================================
            IFPM - CSS ISOLÉ
-           Toutes les classes sont préfixées "ifpm-" pour éviter
-           tout conflit avec app.min.css (qui contient des float, etc.)
            ============================================================ */
 
         :root {
@@ -50,7 +48,6 @@
             line-height: 1.6;
         }
 
-        /* Reset défensif sur tous les conteneurs IFPM */
         [class^="ifpm-"],
         [class*=" ifpm-"] {
             box-sizing: border-box;
@@ -61,7 +58,7 @@
             float: none !important;
         }
 
-        /* ============ BOUTONS IFPM ============ */
+        /* ============ BOUTONS ============ */
         .ifpm-btn {
             display: inline-block;
             background: var(--ifpm-primary);
@@ -84,20 +81,14 @@
             box-shadow: 0 4px 12px rgba(191, 31, 43, 0.4);
         }
 
-        .ifpm-btn-secondary {
-            background: var(--ifpm-secondary);
-        }
-
-        .ifpm-btn-secondary:hover {
-            background: var(--ifpm-secondary-dark);
-        }
+        .ifpm-btn-secondary { background: var(--ifpm-secondary); }
+        .ifpm-btn-secondary:hover { background: var(--ifpm-secondary-dark); }
 
         .ifpm-btn-outline {
             background: transparent;
             border: 2px solid var(--ifpm-primary);
             color: var(--ifpm-primary) !important;
         }
-
         .ifpm-btn-outline:hover {
             background: var(--ifpm-primary);
             color: #fff !important;
@@ -133,9 +124,7 @@
             flex-wrap: wrap;
         }
 
-        .ifpm-header-main {
-            padding: 15px 0;
-        }
+        .ifpm-header-main { padding: 15px 0; }
 
         .ifpm-logo-block {
             display: flex;
@@ -178,9 +167,7 @@
             transition: color 0.3s;
         }
 
-        .ifpm-nav a:hover {
-            color: var(--ifpm-primary) !important;
-        }
+        .ifpm-nav a:hover { color: var(--ifpm-primary) !important; }
 
         /* ============ HERO ============ */
         .ifpm-hero {
@@ -227,13 +214,8 @@
         }
 
         /* ============ TITRES DE SECTION ============ */
-        .ifpm-section {
-            padding: 80px 0;
-        }
-
-        .ifpm-section-gray {
-            background: var(--ifpm-gray);
-        }
+        .ifpm-section { padding: 80px 0; }
+        .ifpm-section-gray { background: var(--ifpm-gray); }
 
         .ifpm-section-title {
             text-align: center;
@@ -263,7 +245,7 @@
             margin: 0 auto;
         }
 
-        /* ============ STATISTIQUES ============ */
+        /* ============ STATS ============ */
         .ifpm-stats {
             background: linear-gradient(135deg, var(--ifpm-dark), #2d2d44);
             padding: 60px 0;
@@ -324,7 +306,7 @@
             flex-shrink: 0;
         }
 
-        /* ============ ATOUTS (Pourquoi choisir) ============ */
+        /* ============ ATOUTS ============ */
         .ifpm-atout-card {
             background: #fff !important;
             padding: 2rem 1.5rem !important;
@@ -410,9 +392,7 @@
             color: #fff;
         }
 
-        .ifpm-admission-card:hover {
-            transform: translateY(-5px);
-        }
+        .ifpm-admission-card:hover { transform: translateY(-5px); }
 
         .ifpm-admission-card h3 {
             font-size: 1.2rem;
@@ -603,9 +583,7 @@
             padding: 80px 0;
         }
 
-        .ifpm-testi .ifpm-section-title h2 {
-            color: #fff;
-        }
+        .ifpm-testi .ifpm-section-title h2 { color: #fff; }
 
         .ifpm-testi-card {
             background: rgba(255, 255, 255, 0.08);
@@ -838,9 +816,7 @@
             transition: background 0.3s;
         }
 
-        .ifpm-footer-social a:hover {
-            background: var(--ifpm-primary);
-        }
+        .ifpm-footer-social a:hover { background: var(--ifpm-primary); }
 
         .ifpm-footer-bottom {
             border-top: 1px solid rgba(255, 255, 255, 0.15);
@@ -853,9 +829,7 @@
             gap: 1rem;
         }
 
-        .ifpm-footer-bottom p {
-            margin: 0;
-        }
+        .ifpm-footer-bottom p { margin: 0; }
 
         .ifpm-footer-bottom-links {
             display: flex;
@@ -899,20 +873,11 @@
             font-size: 1.5rem;
         }
 
-        .ifpm-whatsapp {
-            background: #25D366;
-            bottom: 20px;
-        }
-
-        .ifpm-messenger {
-            background: #0084FF;
-            bottom: 85px;
-        }
+        .ifpm-whatsapp { background: #25D366; bottom: 20px; }
+        .ifpm-messenger { background: #0084FF; bottom: 85px; }
 
         .ifpm-whatsapp:hover,
-        .ifpm-messenger:hover {
-            transform: scale(1.1);
-        }
+        .ifpm-messenger:hover { transform: scale(1.1); }
 
         /* ============ PRELOADER ============ */
         .ifpm-preloader {
@@ -984,17 +949,11 @@
             animation: ifpmLoad 2.5s ease-in-out forwards;
         }
 
-        @keyframes ifpmLoad {
-            to { width: 100%; }
-        }
+        @keyframes ifpmLoad { to { width: 100%; } }
 
-        .ifpm-preloader-fade {
-            animation: ifpmFadeOut 0.8s ease-in-out forwards;
-        }
+        .ifpm-preloader-fade { animation: ifpmFadeOut 0.8s ease-in-out forwards; }
 
-        @keyframes ifpmFadeOut {
-            to { opacity: 0; visibility: hidden; }
-        }
+        @keyframes ifpmFadeOut { to { opacity: 0; visibility: hidden; } }
 
         /* ============ MODAL ============ */
         .ifpm-modal {
@@ -1008,9 +967,7 @@
             padding: 20px;
         }
 
-        .ifpm-modal.active {
-            display: flex;
-        }
+        .ifpm-modal.active { display: flex; }
 
         .ifpm-modal-content {
             background: #fff;
@@ -1035,9 +992,7 @@
             line-height: 1;
         }
 
-        .ifpm-modal-close:hover {
-            color: var(--ifpm-primary);
-        }
+        .ifpm-modal-close:hover { color: var(--ifpm-primary); }
 
         .ifpm-modal h3 {
             color: var(--ifpm-primary);
@@ -1064,22 +1019,13 @@
             box-sizing: border-box;
         }
 
-        .ifpm-modal input[readonly] {
-            background: #f8f9fa;
-        }
+        .ifpm-modal input[readonly] { background: #f8f9fa; }
 
-        .ifpm-field-group {
-            margin-bottom: 1rem;
-        }
+        .ifpm-field-group { margin-bottom: 1rem; }
 
-        /* ============ BLOCS FEATURE (Cité + Transport) ============ */
-        .ifpm-feature-block {
-            padding: 60px 0;
-        }
-
-        .ifpm-feature-block.ifpm-feature-alt {
-            background: var(--ifpm-gray);
-        }
+        /* ============ BLOCS FEATURE ============ */
+        .ifpm-feature-block { padding: 60px 0; }
+        .ifpm-feature-block.ifpm-feature-alt { background: var(--ifpm-gray); }
 
         .ifpm-feature-img-wrap {
             position: relative;
@@ -1162,16 +1108,175 @@
             margin-top: 3px;
         }
 
-        @media (max-width: 768px) {
-            .ifpm-feature-img-wrap img {
-                height: 280px;
-            }
-            .ifpm-feature-content h2 {
-                font-size: 1.5rem;
-            }
+        /* ============ GALERIE HÉBERGEMENT (3 images cliquables) ============ */
+        .ifpm-hebergement-gallery {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: 200px 200px;
+            gap: 10px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            height: 410px;
+            position: relative;
         }
 
-        /* ============ GALERIE ============ */
+        .ifpm-hebergement-gallery::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 80px;
+            height: 80px;
+            border: 3px solid var(--ifpm-secondary);
+            border-radius: 12px;
+            z-index: -1;
+        }
+
+        .ifpm-hebergement-gallery::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--ifpm-primary), var(--ifpm-secondary));
+            border-radius: 12px;
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        .ifpm-hebergement-gallery .ifpm-heb-item {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            background: #eee;
+        }
+
+        .ifpm-hebergement-gallery .ifpm-heb-item:first-child {
+            grid-row: span 2;
+        }
+
+        .ifpm-hebergement-gallery .ifpm-heb-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            display: block;
+        }
+
+        .ifpm-hebergement-gallery .ifpm-heb-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .ifpm-hebergement-gallery .ifpm-heb-item::after {
+            content: '\f00e';
+            font-family: 'Font Awesome 6 Free', 'Font Awesome 5 Free', FontAwesome;
+            font-weight: 900;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            color: #fff;
+            font-size: 1.5rem;
+            background: rgba(191, 31, 43, 0.9);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+
+        .ifpm-hebergement-gallery .ifpm-heb-item:hover::after {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        /* ============ LIGHTBOX ============ */
+        .ifpm-lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            background: rgba(0, 0, 0, 0.95);
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .ifpm-lightbox.active { display: flex; }
+
+        .ifpm-lightbox-img {
+            max-width: 90%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .ifpm-lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: rgba(191, 31, 43, 0.85);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            z-index: 100000;
+        }
+
+        .ifpm-lightbox-close:hover {
+            background: var(--ifpm-primary);
+            transform: rotate(90deg);
+        }
+
+        .ifpm-lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            border: none;
+            width: 55px;
+            height: 55px;
+            cursor: pointer;
+            border-radius: 50%;
+            font-size: 1.3rem;
+            transition: background 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ifpm-lightbox-nav:hover { background: var(--ifpm-primary); }
+        .ifpm-lightbox-prev { left: 30px; }
+        .ifpm-lightbox-next { right: 30px; }
+
+        .ifpm-lightbox-counter {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #fff;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* ============ GALERIE GÉNÉRALE ============ */
         .ifpm-gallery img {
             width: 100%;
             height: 240px;
@@ -1179,13 +1284,12 @@
             border-radius: 12px;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
             transition: transform 0.3s;
+            cursor: pointer;
         }
 
-        .ifpm-gallery img:hover {
-            transform: scale(1.03);
-        }
+        .ifpm-gallery img:hover { transform: scale(1.03); }
 
-        /* ============ ARTICLES (NEWS) ============ */
+        /* ============ ARTICLES ============ */
         .ifpm-article-meta {
             color: #888;
             font-size: 0.85rem;
@@ -1208,51 +1312,38 @@
 
         /* ============ RESPONSIVE ============ */
         @media (max-width: 992px) {
-            .ifpm-nav {
-                display: none;
-            }
-            .ifpm-hero-title {
-                font-size: 2.4rem;
-            }
-            .ifpm-section-title h2 {
-                font-size: 2rem;
-            }
+            .ifpm-nav { display: none; }
+            .ifpm-hero-title { font-size: 2.4rem; }
+            .ifpm-section-title h2 { font-size: 2rem; }
         }
 
         @media (max-width: 768px) {
-            .ifpm-section {
-                padding: 60px 0;
+            .ifpm-section { padding: 60px 0; }
+            .ifpm-hero { padding: 70px 0; }
+            .ifpm-hero-title { font-size: 1.9rem; }
+            .ifpm-form-row { grid-template-columns: 1fr; }
+            .ifpm-stat-number { font-size: 2rem; }
+            .ifpm-section-title h2 { font-size: 1.7rem; }
+            .ifpm-categorie-titre h3 { font-size: 1.3rem; padding: 0 1rem; }
+            .ifpm-newsletter-social { justify-content: flex-start; margin-top: 1.5rem; }
+            .ifpm-footer-bottom { flex-direction: column; text-align: center; }
+            .ifpm-feature-img-wrap img { height: 280px; }
+            .ifpm-feature-content h2 { font-size: 1.5rem; }
+            .ifpm-hebergement-gallery {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 180px 180px;
+                height: 370px;
             }
-            .ifpm-hero {
-                padding: 70px 0;
+            .ifpm-hebergement-gallery .ifpm-heb-item:first-child {
+                grid-row: span 1;
+                grid-column: span 2;
             }
-            .ifpm-hero-title {
-                font-size: 1.9rem;
-            }
-            .ifpm-form-row {
-                grid-template-columns: 1fr;
-            }
-            .ifpm-stat-number {
-                font-size: 2rem;
-            }
-            .ifpm-section-title h2 {
-                font-size: 1.7rem;
-            }
-            .ifpm-categorie-titre h3 {
-                font-size: 1.3rem;
-                padding: 0 1rem;
-            }
-            .ifpm-newsletter-social {
-                justify-content: flex-start;
-                margin-top: 1.5rem;
-            }
-            .ifpm-footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
+            .ifpm-lightbox-prev { left: 10px; }
+            .ifpm-lightbox-next { right: 10px; }
+            .ifpm-lightbox-nav { width: 45px; height: 45px; font-size: 1.1rem; }
         }
 
-        /* Grille Bootstrap-like simple (sans dépendre de Bootstrap pour ces sections) */
+        /* ============ GRILLE ============ */
         .ifpm-container {
             max-width: 1200px;
             margin: 0 auto;
@@ -1343,7 +1434,7 @@
     </header>
 
     <!-- BOUTONS FLOTTANTS -->
-    <a href="https://wa.me/+237691612145?text=Bonjour%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20les%20formations%20de%20l%27IFPM%20Ndazoa." class="ifpm-whatsapp" target="_blank" title="WhatsApp">
+    <a href="https://wa.me/+237695045057?text=Bonjour%2C%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20les%20formations%20de%20l%27IFPM%20Ndazoa." class="ifpm-whatsapp" target="_blank" title="WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
     <a href="https://www.facebook.com/profile.php?id=61577186635321" class="ifpm-messenger" target="_blank" title="Messenger">
@@ -1413,12 +1504,12 @@
                 <div class="ifpm-col ifpm-col-6" data-aos="fade-left">
                     <span class="ifpm-hero-subtitle" style="color: var(--ifpm-secondary);">À propos de l'IFPM</span>
                     <h2 style="color: var(--ifpm-primary); font-size: 2.2rem; margin: 0.5rem 0 1rem 0;">Une institution dédiée aux métiers</h2>
-                 <p style="color: #555; line-height: 1.7;">
-    L'<strong>IFPM de Ndazoa</strong> est un centre d'excellence dédié à la formation aux métiers porteurs. Notre vocation est claire : former des artisans et professionnels qualifiés, capables de répondre aux besoins concrets du marché du travail et de bâtir leur propre avenir.
-</p>
-<p style="color: #555; line-height: 1.7;">
-    Notre approche pédagogique privilégie la <strong>pratique sur le terrain</strong>. Ateliers modernes et bien équipés, formateurs confirmés issus du monde professionnel, stages en entreprise et accompagnement personnalisé à l'insertion : chaque détail est pensé pour transformer votre passion en métier, et votre métier en réussite.
-</p>
+                    <p style="color: #555; line-height: 1.7;">
+                        L'<strong>IFPM de Ndazoa</strong> est un centre d'excellence dédié à la formation aux métiers porteurs. Notre vocation est claire : former des artisans et professionnels qualifiés, capables de répondre aux besoins concrets du marché du travail et de bâtir leur propre avenir.
+                    </p>
+                    <p style="color: #555; line-height: 1.7;">
+                        Notre approche pédagogique privilégie la <strong>pratique sur le terrain</strong>. Ateliers modernes et bien équipés, formateurs confirmés issus du monde professionnel, stages en entreprise et accompagnement personnalisé à l'insertion : chaque détail est pensé pour transformer votre passion en métier, et votre métier en réussite.
+                    </p>
                     <ul class="ifpm-about-list">
                         <li><i class="fas fa-check-circle"></i> Formations courtes et qualifiantes (6 à 24 mois)</li>
                         <li><i class="fas fa-check-circle"></i> Ateliers modernes et équipements professionnels</li>
@@ -1430,7 +1521,7 @@
         </div>
     </section>
 
-    <!-- POURQUOI NOUS CHOISIR (CORRIGÉ) -->
+    <!-- POURQUOI NOUS CHOISIR -->
     <section class="ifpm-section ifpm-section-gray">
         <div class="ifpm-container">
             <div class="ifpm-section-title">
@@ -1769,7 +1860,6 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="fade-up">
                     <div class="ifpm-testi-card">
                         <div class="ifpm-testi-header">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=80" class="ifpm-testi-avatar" alt="Emmanuel">
                             <div class="ifpm-testi-info">
                                 <h5>Emmanuel Ndongo</h5>
                                 <span>Maçonnerie</span>
@@ -1784,7 +1874,6 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="ifpm-testi-card">
                         <div class="ifpm-testi-header">
-                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&q=80" class="ifpm-testi-avatar" alt="Clara">
                             <div class="ifpm-testi-info">
                                 <h5>Clara Essomba</h5>
                                 <span>Couture &amp; Stylisme</span>
@@ -1799,7 +1888,6 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="fade-up" data-aos-delay="200">
                     <div class="ifpm-testi-card">
                         <div class="ifpm-testi-header">
-                            <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=120&q=80" class="ifpm-testi-avatar" alt="Jean">
                             <div class="ifpm-testi-info">
                                 <h5>Jean-Pierre Mbarga</h5>
                                 <span>Électricité Bâtiment</span>
@@ -1826,20 +1914,28 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="zoom-in"><img src="{{ asset('WhatsApp Image 2026-05-07 at 13.53.33 (1).jpeg') }}" alt="Atelier"></div>
                 <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="100"><img src="{{ asset('WhatsApp Image 2026-05-07 at 13.54.06.jpeg') }}" alt="Atelier"></div>
                 <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="200"><img src="{{ asset('WhatsApp Image 2026-05-07 at 13.54.05.jpeg') }}" alt="Salle"></div>
-                <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="300"><img src="{{asset('WhatsApp Image 2026-05-07 at 13.53.33 (2).jpeg')}}" alt="Pratique"></div>
-                <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="400"><img src="{{asset('WhatsApp Image 2026-05-07 at 13.54.06 (2).jpeg')}}" alt="Étudiants"></div>
-                <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="500"><img src="{{asset('WhatsApp Image 2026-05-07 at 13.53.32 (2).jpeg')}}" alt="Campus"></div>
+                <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="300"><img src="{{ asset('WhatsApp Image 2026-05-07 at 13.53.33 (2).jpeg') }}" alt="Pratique"></div>
+                <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="400"><img src="{{ asset('WhatsApp Image 2026-05-07 at 13.54.06 (2).jpeg') }}" alt="Étudiants"></div>
+                <div class="ifpm-col ifpm-col-4" data-aos="zoom-in" data-aos-delay="500"><img src="{{ asset('WhatsApp Image 2026-05-07 at 13.53.32 (2).jpeg') }}" alt="Campus"></div>
             </div>
         </div>
     </section>
 
-    <!-- CITÉ UNIVERSITAIRE / HÉBERGEMENT -->
+    <!-- CITÉ UNIVERSITAIRE / HÉBERGEMENT (3 images cliquables) -->
     <section class="ifpm-feature-block">
         <div class="ifpm-container">
             <div class="ifpm-row" style="align-items: center;">
                 <div class="ifpm-col ifpm-col-6" data-aos="fade-right">
-                    <div class="ifpm-feature-img-wrap">
-                        <img src="{{ asset('asset_vitrine/assets/img/normal/video1.png') }}  " alt="Cité universitaire IFPM Ndazoa">
+                    <div class="ifpm-hebergement-gallery">
+                        <div class="ifpm-heb-item" onclick="ifpmOpenLightbox(0, ifpmHebergementImages)">
+                            <img src="{{ asset('h1.jpeg') }}" alt="Cité universitaire IFPM Ndazoa - vue 1">
+                        </div>
+                        <div class="ifpm-heb-item" onclick="ifpmOpenLightbox(1, ifpmHebergementImages)">
+                            <img src="{{ asset('h2.jpeg') }}" alt="Cité universitaire IFPM Ndazoa - vue 2">
+                        </div>
+                        <div class="ifpm-heb-item" onclick="ifpmOpenLightbox(2, ifpmHebergementImages)">
+                            <img src="{{ asset('h3.jpeg') }}" alt="Cité universitaire IFPM Ndazoa - vue 3">
+                        </div>
                     </div>
                 </div>
                 <div class="ifpm-col ifpm-col-6" data-aos="fade-left">
@@ -2118,7 +2214,7 @@
                             </div>
                             <div class="ifpm-footer-contact-line">
                                 <i class="fas fa-phone"></i>
-                                <span>+237 691 612 145 | +237 695 830 031</span>
+                                <span>+237 695 045 057 | 655 341 939 | 672 975 394</span>
                             </div>
                             <div class="ifpm-footer-contact-line">
                                 <i class="fas fa-envelope"></i>
@@ -2139,13 +2235,74 @@
         </div>
     </footer>
 
+    <!-- LIGHTBOX -->
+    <div class="ifpm-lightbox" id="ifpmLightbox">
+        <button class="ifpm-lightbox-close" onclick="ifpmCloseLightbox()" type="button">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="ifpm-lightbox-nav ifpm-lightbox-prev" onclick="ifpmChangeImage(-1)" type="button">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="ifpm-lightbox-nav ifpm-lightbox-next" onclick="ifpmChangeImage(1)" type="button">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <img class="ifpm-lightbox-img" id="ifpmLightboxImg" alt="">
+        <div class="ifpm-lightbox-counter" id="ifpmLightboxCounter">1 / 3</div>
+    </div>
+
     <!-- JS -->
     <script src="{{ asset('asset_vitrine/assets/js/vendor/jquery-3.6.0.min.js') }}"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
+        // ===== LIGHTBOX IFPM =====
+        const ifpmHebergementImages = [
+            "{{ asset('asset_vitrine/assets/img/normal/video1.png') }}",
+            "{{ asset('WhatsApp Image 2026-05-07 at 13.54.05.jpeg') }}",
+            "{{ asset('WhatsApp Image 2026-05-07 at 13.54.06.jpeg') }}"
+        ];
+
+        let ifpmCurrentImages = [];
+        let ifpmCurrentIndex = 0;
+
+        function ifpmOpenLightbox(index, imagesArray) {
+            ifpmCurrentImages = imagesArray;
+            ifpmCurrentIndex = index;
+            document.getElementById('ifpmLightboxImg').src = ifpmCurrentImages[index];
+            document.getElementById('ifpmLightboxCounter').textContent = (index + 1) + ' / ' + ifpmCurrentImages.length;
+            document.getElementById('ifpmLightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function ifpmCloseLightbox() {
+            document.getElementById('ifpmLightbox').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function ifpmChangeImage(direction) {
+            ifpmCurrentIndex += direction;
+            if (ifpmCurrentIndex < 0) ifpmCurrentIndex = ifpmCurrentImages.length - 1;
+            if (ifpmCurrentIndex >= ifpmCurrentImages.length) ifpmCurrentIndex = 0;
+            document.getElementById('ifpmLightboxImg').src = ifpmCurrentImages[ifpmCurrentIndex];
+            document.getElementById('ifpmLightboxCounter').textContent = (ifpmCurrentIndex + 1) + ' / ' + ifpmCurrentImages.length;
+        }
+
+        // Fermer en cliquant sur le fond
+        document.getElementById('ifpmLightbox').addEventListener('click', function(e) {
+            if (e.target === this) ifpmCloseLightbox();
+        });
+
+        // Raccourcis clavier
+        document.addEventListener('keydown', function(e) {
+            if (!document.getElementById('ifpmLightbox').classList.contains('active')) return;
+            if (e.key === 'Escape') ifpmCloseLightbox();
+            if (e.key === 'ArrowLeft') ifpmChangeImage(-1);
+            if (e.key === 'ArrowRight') ifpmChangeImage(1);
+        });
+
+        // ===== AOS =====
         AOS.init({ duration: 800, once: true });
 
-        // Modal d'inscription
+        // ===== Modal d'inscription =====
         document.querySelectorAll('.register-btn').forEach(button => {
             button.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -2162,17 +2319,19 @@
             if (event.target === this) this.classList.remove('active');
         });
 
-        // Preloader
+        // ===== Preloader =====
         window.addEventListener('load', function () {
             const preloader = document.getElementById('ifpmPreloader');
             preloader.classList.add('ifpm-preloader-fade');
             setTimeout(() => { preloader.style.display = 'none'; }, 800);
         });
 
-        // Smooth scroll
+        // ===== Smooth scroll =====
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
-                const target = document.querySelector(this.getAttribute('href'));
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                const target = document.querySelector(href);
                 if (target) {
                     e.preventDefault();
                     target.scrollIntoView({ behavior: 'smooth', block: 'start' });
