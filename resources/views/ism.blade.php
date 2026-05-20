@@ -1759,6 +1759,7 @@
     </div>
 
     <!-- TÉMOIGNAGES -->
+    <!-- TÉMOIGNAGES -->
     <section class="ifpm-testi">
         <div class="ifpm-container">
             <div class="ifpm-section-title">
@@ -1769,7 +1770,7 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="fade-up">
                     <div class="ifpm-testi-card">
                         <div class="ifpm-testi-header">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=80" class="ifpm-testi-avatar" alt="Emmanuel">
+                            <img src="{{ asset('asset_vitrine/assets/img/update1/filieres/KANE.png') }}" class="ifpm-testi-avatar" alt="Emmanuel">
                             <div class="ifpm-testi-info">
                                 <h5>Emmanuel Ndongo</h5>
                                 <span>Maçonnerie</span>
@@ -1784,7 +1785,7 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="ifpm-testi-card">
                         <div class="ifpm-testi-header">
-                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&q=80" class="ifpm-testi-avatar" alt="Clara">
+                            <img src="{{ asset('asset_vitrine/assets/img/update1/filieres/pngtree-confident-expert-in-black-professional-real-person-photos-png-image_20985331.png') }}" class="ifpm-testi-avatar" alt="Clara">
                             <div class="ifpm-testi-info">
                                 <h5>Clara Essomba</h5>
                                 <span>Couture &amp; Stylisme</span>
@@ -1799,7 +1800,7 @@
                 <div class="ifpm-col ifpm-col-4" data-aos="fade-up" data-aos-delay="200">
                     <div class="ifpm-testi-card">
                         <div class="ifpm-testi-header">
-                            <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=120&q=80" class="ifpm-testi-avatar" alt="Jean">
+                            <img src="{{ asset('asset_vitrine/assets/img/update1/filieres/point-vue-personne-acclamant-match-football-television-adulte-regardant-chaine-sportive-television-degustant-collation-pop-corn-pour-activite-temps-libre-homme-regardant-camera-s-amusant_482257-34125.avif') }}" class="ifpm-testi-avatar" alt="Jean">
                             <div class="ifpm-testi-info">
                                 <h5>Jean-Pierre Mbarga</h5>
                                 <span>Électricité Bâtiment</span>
